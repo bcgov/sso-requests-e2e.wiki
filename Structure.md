@@ -77,4 +77,4 @@ The list above is impressive and we are not there yet. The current implementatio
 
 ## Structure
 
-![Structure](media/framework_structure.png)
+![Structure](https://raw.githubusercontent.com/bcgov/sso-requests-e2e/main/media/framework_structure.png)
